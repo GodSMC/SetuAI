@@ -1,1 +1,71 @@
-{}
+[
+    {
+        "name": "PM Kisan Samman Nidhi",
+        "emoji": "🌾",
+        "eligibility": [
+            "Indian citizen",
+            "Must be a small or marginal farmer",
+            "Must own cultivable land (as per land records)",
+            "Family income should not exceed the scheme limit"
+        ],
+        "benefit": "₹6,000 per year paid in 3 instalments of ₹2,000 directly to your bank account.",
+        "documents": [
+            "Aadhaar Card",
+            "Bank Account (linked to Aadhaar)",
+            "Land Ownership Papers",
+            "Mobile Number"
+        ],
+        "keywords": [
+            "kisan", "farmer", "kheti", "farming",
+            "pm kisan", "agriculture", "krishi",
+            "kisaan", "fasal", "crop", "land"
+        ]
+    },
+    {
+        "name": "National Scholarship Portal (NSP)",
+        "emoji": "🎓",
+        "eligibility": [
+            "Indian citizen",
+            "Student enrolled in a recognised school/college",
+            "Family annual income below ₹2.5 lakh (varies by scholarship)",
+            "Good academic record (usually 50%+ marks)"
+        ],
+        "benefit": "Scholarship amount varies from ₹5,000 to ₹50,000+ per year depending on the specific scholarship and course level.",
+        "documents": [
+            "Aadhaar Card",
+            "Income Certificate",
+            "Previous Year Marksheet",
+            "Bank Account Passbook",
+            "Bonafide / Enrolment Certificate"
+        ],
+        "keywords": [
+            "scholarship", "student", "padhai",
+            "study", "college", "school",
+            "education", "vidyarthi", "padhna",
+            "fee", "fees", "tuition"
+        ]
+    },
+    {
+        "name": "Ayushman Bharat (PM-JAY)",
+        "emoji": "🏥",
+        "eligibility": [
+            "Indian citizen",
+            "Family listed in SECC (Socio-Economic Caste Census) 2011 data",
+            "No existing government health insurance",
+            "Covers rural and urban poor families"
+        ],
+        "benefit": "Free health insurance cover of ₹5,00,000 per family per year for hospitalisation at any empanelled hospital.",
+        "documents": [
+            "Aadhaar Card",
+            "Ration Card or SECC listed family ID",
+            "Mobile Number",
+            "Any government photo ID"
+        ],
+        "keywords": [
+            "ayushman", "hospital", "ilaj",
+            "health", "bimar", "doctor",
+            "treatment", "medical", "swasthya",
+            "insurance", "bimari", "dawai"
+        ]
+    }
+]
